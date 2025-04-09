@@ -17,7 +17,7 @@ jobs:
         wget https://pypa-advisory-db.storage.googleapis.com/triage/pypi_links.json
         wget https://pypa-advisory-db.storage.googleapis.com/triage/pypi_versions.json
     - run: |
-        for year in {2000..2030}; do
+        for year in $(seq 2002 $(date +%Y)); do
           wget https://storage.googleapis.com/cve-osv-conversion/nvd/nvdcve-2.0-$year.json;
         done
     - run: |
