@@ -23,7 +23,7 @@ affected:
     repo: https://github.com/python-pillow/pillow
   - type: ECOSYSTEM
     events:
-    - introduced: "0"
+    - introduced: "11.2.0"
     - fixed: 11.3.0
   versions:
   - 11.2.0
