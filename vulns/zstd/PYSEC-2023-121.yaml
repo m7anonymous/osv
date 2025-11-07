@@ -1,6 +1,7 @@
 id: PYSEC-2023-121
 modified: 2023-07-25T16:31:58.309647Z
 published: 2023-03-31T20:15:00Z
+withdrawn: 2025-11-07T08:36:08Z
 aliases:
 - CVE-2022-4899
 details: A vulnerability was found in zstd v1.4.10, where an attacker can supply empty
