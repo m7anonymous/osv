@@ -36,6 +36,7 @@ affected:
   - type: ECOSYSTEM
     events:
     - introduced: '0'
+    - last_affected: '1.1.0'
     - fixed: '1.1.1'
   versions:
   - 0.1.0
