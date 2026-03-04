@@ -21,7 +21,7 @@ jobs:
           wget https://storage.googleapis.com/cve-osv-conversion/nvd/nvdcve-2.0-$year.json;
         done
     - run: |
-        go install github.com/google/osv/vulnfeeds/cmd/pypi@9d246b44e61fbcb7586686722c8ad9ea579d3427 # master
+        go install github.com/google/osv/vulnfeeds/cmd/pypi@4fcedbd3c18bbfefb5bae7c854a7af5e30cc3321 # master
         for nvdfile in nvdcve-2.0-*.json; do
           pypi -false_positives triage/false_positives.yaml \
                -nvd_json $nvdfile \

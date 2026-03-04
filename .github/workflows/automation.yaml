@@ -15,7 +15,7 @@ jobs:
     - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
       with:
         fetch-depth: 64
-    - uses: google/osv/actions/analyze@9d246b44e61fbcb7586686722c8ad9ea579d3427 # master
+    - uses: google/osv/actions/analyze@4fcedbd3c18bbfefb5bae7c854a7af5e30cc3321 # master
       with:
         analyze-git: false
         pr-base: HEAD~63
@@ -37,7 +37,7 @@ jobs:
       with:
         go-version: '^1.16.4'
     - run: |
-        go install github.com/google/osv/vulnfeeds/cmd/ids@9d246b44e61fbcb7586686722c8ad9ea579d3427 # master
+        go install github.com/google/osv/vulnfeeds/cmd/ids@4fcedbd3c18bbfefb5bae7c854a7af5e30cc3321 # master
         ids -dir=./vulns -prefix PYSEC
         git config user.name github-actions
         git config user.email github-actions@github.com
