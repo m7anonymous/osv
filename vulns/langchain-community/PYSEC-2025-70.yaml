@@ -26,6 +26,11 @@ affected:
     events:
     - introduced: "0"
     - fixed: 0.0.28
+  ecosystem_specific:
+    imports:
+      - attribute: RequestsToolkit
+        modules:
+          - langchain_community.agent_toolkits.openapi.toolkit
   versions:
   - 0.0.1
   - 0.0.10
