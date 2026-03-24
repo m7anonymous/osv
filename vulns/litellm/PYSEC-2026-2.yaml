@@ -6,8 +6,8 @@ details: |
   two new releases of `litellm` were uploaded to PyPI containing automatically activated malware,
   harvesting sensitive credentials and files, and exfiltrating to a remote API.
 
-  The malicious code runs during importing the package and scans the file
-  system and environment variables, collecting all kinds of
+  The malicious code runs during importing any module from the package and scans
+  the file system and environment variables, collecting all kinds of
   sensitive data, including but not limited to private SSH keys, credentials to Git and
   Docker repositories, dotenv files, tokens to Kubernetes service accounts,
   databases and LDAP configuration. Also exfiltrated are multiple shell history
