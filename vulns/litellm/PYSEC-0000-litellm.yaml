@@ -34,5 +34,7 @@ references:
 - type: ARTICLE
   url: https://www.wiz.io/blog/teampcp-attack-kics-github-action
 credits:
+- type: REPORTER
+  name: Callum McMahon, Futuresearch
 - type: COORDINATOR
   name: Mike Fiedler
