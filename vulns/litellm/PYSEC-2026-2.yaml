@@ -8,7 +8,7 @@ details: |
   
   Anyone who has installed and run the project should assume
   any credentials available to litellm environment may have been exposed,
-  and revoke/rotate thema ccordingly.
+  and revoke/rotate them accordingly.
 affected:
 - package:
     name: litellm
