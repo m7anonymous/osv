@@ -25,6 +25,11 @@ affected:
     events:
     - introduced: 0.12.27
     - fixed: 0.12.41
+  ecosystem_specific:
+    imports:
+      - attribute: ImageDocument
+        modules:
+          - llama_index.core.schema
   versions:
   - 0.12.27
   - 0.12.28

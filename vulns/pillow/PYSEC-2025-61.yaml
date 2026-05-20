@@ -17,6 +17,11 @@ affected:
   versions:
   - 11.2.0
   - 11.2.1
+  ecosystem_specific:
+    imports:
+      - attribute: save
+        modules:
+          - PIL.Image
 aliases:
 - CVE-2025-48379
 - GHSA-xg8h-j46f-w952
