@@ -1,6 +1,7 @@
 id: PYSEC-2023-121
 modified: 2026-02-25T19:20:58Z
 published: 2023-03-31T20:15:00Z
+withdrawn: 2025-11-07T08:36:08Z
 aliases:
 - CVE-2022-4899
 summary: zstd vulnerable to buffer overrun
