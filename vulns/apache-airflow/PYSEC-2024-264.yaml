@@ -6,12 +6,12 @@ affected:
   ranges:
   - events:
     - introduced: '0'
-    - {}
-    - {}
-    - {}
-    - {}
-    - {}
-    - {}
+    - last_affected: 2.9.0-NA
+    - last_affected: 2.9.0-beta1
+    - last_affected: 2.9.0-beta2
+    - last_affected: 2.9.0-rc1
+    - last_affected: 2.9.0-rc2
+    - last_affected: 2.9.0-rc3
     type: ECOSYSTEM
   versions:
   - 1.10.0

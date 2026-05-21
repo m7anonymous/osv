@@ -13,8 +13,8 @@ affected:
   - type: ECOSYSTEM
     events:
     - introduced: "0"
-    - {}
-    - {}
+    - last_affected: 3.0.0
+    - last_affected: 3.1.0
 references:
 - type: REPORT
   url: https://github.com/sammycage/lunasvg/issues/209
