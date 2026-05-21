@@ -6,10 +6,10 @@ affected:
   ranges:
   - events:
     - introduced: '0'
-    - {}
-    - {}
-    - {}
-    - {}
+    - last_affected: 0.10.9
+    - last_affected: 0.10.10
+    - last_affected: 0.10.11
+    - last_affected: 0.8.5
     type: ECOSYSTEM
   versions:
   - 1.27.90

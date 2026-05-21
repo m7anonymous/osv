@@ -6,8 +6,8 @@ affected:
   ranges:
   - events:
     - introduced: '0'
-    - {}
-    - {}
+    - last_affected: 2.5.0-NA
+    - last_affected: 2.7.1-NA
     type: ECOSYSTEM
   versions:
   - 1.0.0

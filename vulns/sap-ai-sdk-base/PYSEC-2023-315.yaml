@@ -6,8 +6,8 @@ affected:
   ranges:
   - events:
     - introduced: '0'
-    - {}
-    - {}
+    - last_affected: '420'
+    - last_affected: '430'
     type: ECOSYSTEM
   versions:
   - 3.1.2

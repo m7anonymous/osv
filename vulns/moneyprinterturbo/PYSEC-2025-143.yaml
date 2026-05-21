@@ -6,7 +6,7 @@ affected:
   ranges:
   - events:
     - introduced: '0'
-    - {}
+    - last_affected: 1.2.6
     type: ECOSYSTEM
   versions:
   - 1.4.5

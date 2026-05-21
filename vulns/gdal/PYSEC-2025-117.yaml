@@ -6,7 +6,7 @@ affected:
   ranges:
   - events:
     - introduced: '0'
-    - {}
+    - last_affected: 3.10.2-NA
     type: ECOSYSTEM
   versions:
   - 1.10.0

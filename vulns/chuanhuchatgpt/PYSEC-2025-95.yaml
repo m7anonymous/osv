@@ -6,7 +6,7 @@ affected:
   ranges:
   - events:
     - introduced: '0'
-    - {}
+    - last_affected: '2024-09-19'
     type: ECOSYSTEM
   versions:
   - 3.2.5
